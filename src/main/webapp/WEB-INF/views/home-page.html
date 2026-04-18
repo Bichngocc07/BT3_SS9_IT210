@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Theme</title>
+</head>
+
+<body th:style="${theme == 'dark'} ? 'background:black;color:white' : 'background:white;color:black'">
+
+<h1>Trang chủ</h1>
+
+<form action="/change-theme" method="post">
+    <button name="theme" value="light">Light Mode</button>
+    <button name="theme" value="dark">Dark Mode</button>
+</form>
+
+</body>
+</html>
